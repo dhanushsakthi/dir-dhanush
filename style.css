@@ -2116,3 +2116,144 @@ img {
         font-size: 0.85rem;
     }
 }
+
+/* ============================================
+   FEATURED FILMS
+   Dark card, gold border — same cinematic theme
+   ============================================ */
+.films-section {
+    background: var(--bg-primary);
+}
+
+.films-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    margin-top: 8px;
+}
+
+.film-card {
+    background: var(--bg-card);
+    border: 1px solid var(--gold-primary);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    transition: transform var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.film-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--gold-light);
+}
+
+.film-video {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: #000;
+}
+
+.film-video iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.film-body {
+    padding: 24px;
+}
+
+.film-role {
+    display: inline-block;
+    padding: 4px 12px;
+    background: var(--red-primary);
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.film-title {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.film-desc {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.film-meta {
+    color: var(--gold-primary);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.film-links {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.films-more {
+    margin-top: 32px;
+    text-align: center;
+}
+
+.films-more p {
+    color: var(--text-secondary);
+    margin-bottom: 14px;
+}
+
+.films-more-link {
+    color: var(--gold-primary);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.films-more-link:hover {
+    color: var(--gold-light);
+    text-decoration: underline;
+}
+
+.films-more .btn {
+    margin: 4px 6px 18px;
+}
+
+/* Hero availability + pitch (replaces the old JARVIS line) */
+.hero-availability {
+    color: var(--gold-primary);
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.02em;
+    text-align: center;
+    margin-top: 18px;
+}
+
+.hero-pitch {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.6;
+    max-width: 640px;
+    margin: 12px auto 0;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .films-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .film-body {
+        padding: 20px;
+    }
+}
