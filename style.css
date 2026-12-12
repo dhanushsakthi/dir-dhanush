@@ -176,11 +176,20 @@ img {
 }
 
 .loader-text {
+    font-family: var(--font-display);
+    color: var(--gold-primary);
+    font-size: 1.4rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.loader-slate {
     font-family: var(--font-accent);
     color: var(--text-secondary);
-    font-size: 0.9rem;
+    font-size: 0.75rem;
     letter-spacing: 3px;
     text-transform: uppercase;
+    margin-top: 10px;
 }
 
 /* ============================================

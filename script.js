@@ -7,7 +7,7 @@
 window.addEventListener('load', () => {
     setTimeout(() => {
         document.getElementById('preloader').classList.add('loaded');
-    }, 1800);
+    }, 900);
 });
 
 // ========== CUSTOM CURSOR ==========
